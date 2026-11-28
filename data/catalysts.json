@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-27T13:33:34.117081+00:00",
+  "last_updated": "2026-11-28T16:41:27.041314+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -2966,6 +2966,120 @@
       "deal_value_usd": null,
       "therapeutic_area": "Other Biotech",
       "link": "https://www.prnewswire.com/news-releases/eqt-healthcare-growth-to-acquire-majority-stake-in-specialty-european-pharmaceutical-business-kelso-pharma-302951594.html",
+      "status": "reported"
+    },
+    {
+      "target": "Samsung Biologics",
+      "acquirer": "Samsung Biologics",
+      "status": "Public",
+      "date": "20 Jul 2026",
+      "deal_value_usd": 1800000000.0,
+      "deal_value_text": "~CHF 1.46B (~US$1.8B) equity value",
+      "premium": "~40% to the undisturbed 10 April 2026 close (CHF 31.65)",
+      "therapeutic_area": "Peptide CDMO / manufacturing infrastructure (GLP-1 peptide capacity)",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Ipsen",
+      "acquirer": "Ipsen",
+      "status": "Private",
+      "date": "01 Jul 2026",
+      "deal_value_usd": 800000000.0,
+      "deal_value_text": "Over €700M / ~US$800M",
+      "premium": "N/A",
+      "therapeutic_area": "Rare disease / Transplant medicine / Infectious disease",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "CVC / GBL-led consortium",
+      "acquirer": "CVC / GBL-led consortium",
+      "status": "Public",
+      "date": "22 May 2026",
+      "deal_value_usd": 12400000000.0,
+      "deal_value_text": "~€10.7B / ~US$12.4B equity value",
+      "premium": "~12.9% to undisturbed 25 Mar 2026 price",
+      "therapeutic_area": "Specialty pharma / Rare disease / Primary care",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Esperion Therapeutics",
+      "acquirer": "Esperion Therapeutics",
+      "status": "Private",
+      "date": "03 Mar 2026",
+      "deal_value_usd": 180000000.0,
+      "deal_value_text": "US$75M upfront + up to US$180M milestones + royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Cardiovascular",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Virbac to acquire Axiota Animal Health, Inc. creating a leading global platform for innovative cattle health solutions",
+      "acquirer": "Virbac",
+      "date": "25 Nov 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/11/25/3410468/0/en/virbac-to-acquire-axiota-animal-health-inc-creating-a-leading-global-platform-for-innovative-cattle-health-solutions.html",
+      "status": "reported"
+    },
+    {
+      "target": "Fulcrum Therapeutics Declares Special Cash Dividend in Connection with the Proposed Merger with Slate Medicines",
+      "acquirer": null,
+      "date": "27 Nov 2026",
+      "deal_value_usd": 275700000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/11/27/3411464/0/en/fulcrum-therapeutics-declares-special-cash-dividend-in-connection-with-the-proposed-merger-with-slate-medicines.html",
       "status": "reported"
     }
   ]
