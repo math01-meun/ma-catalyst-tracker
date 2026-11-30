@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T06:52:59.088411+00:00",
+  "last_updated": "2026-11-30T20:55:14.304646+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -3285,6 +3285,83 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Atley and CMIT expand U.S. infrastructure for astatine-211 radiopharmaceutical development",
+      "acquirer": null,
+      "date": "30 Nov 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/atley-and-cmit-expand-us-infrastructure-for-astatine-211-radiopharmaceutical-development-302952993.html",
+      "status": "reported"
+    },
+    {
+      "target": "Zydus Life to acquire Swiss pharma firm Sintetica for $227 million",
+      "acquirer": "Zydus Life",
+      "date": "30 Nov 2026",
+      "deal_value_usd": 227000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObDVuWU5ZUmVLbmJrMHJrWHE3WFBvUGNtQlRDQjIyY2gtLXRUS0kzOWxpVzFNMEkyRmppZng3a2lZNkdIUktsX29jQjJqc1NoVGtJcklPbGRPZjJzMkstMTk4eGlTb2xlOUlpUWRiM3UzNFBSTjZkY3k4dWdRMHJiQ3RxVElqSUx0dk9GUDdaOXY3blMyd2tr?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "METiS Therapeutics Partners with Biogen on Muscle-Targeted LNP Therapies, Potential Milestone Payments of About $500 Million",
+      "acquirer": null,
+      "date": "30 Nov 2026",
+      "deal_value_usd": 500000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xX1V0Y2hkM3djU212Z2s4S2Z1UjIzM1pXbTdqR3ZJcjcwU1ZYUFhMMl9zNkc2ckhKaVBPazhobUthVXFxVHgtZ0R0VXFRS2lsUnc1aFBoT3VDUHZGTllqSUFuTWY5OFJSMDNxRTF0MEN1Xy0yakE?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
