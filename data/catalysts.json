@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T20:55:14.304646+00:00",
+  "last_updated": "2026-12-01T14:54:59.221393+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -3360,6 +3360,73 @@
       "deal_value_usd": 500000000.0,
       "therapeutic_area": "Other Biotech",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xX1V0Y2hkM3djU212Z2s4S2Z1UjIzM1pXbTdqR3ZJcjcwU1ZYUFhMMl9zNkc2ckhKaVBPazhobUthVXFxVHgtZ0R0VXFRS2lsUnc1aFBoT3VDUHZGTllqSUFuTWY5OFJSMDNxRTF0MEN1Xy0yakE?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "RoundTable Healthcare Partners Agrees to Sell Everwell Health to Balchem Corporation for $810 Million",
+      "acquirer": null,
+      "date": "01 Dec 2026",
+      "deal_value_usd": 810000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/roundtable-healthcare-partners-agrees-to-sell-everwell-health-to-balchem-corporation-for-810-million-302954031.html",
+      "status": "reported"
+    },
+    {
+      "target": "Shionogi to Acquire UK Biotech F2G for Up to $1.55 Billion",
+      "acquirer": "Shionogi",
+      "date": "01 Dec 2026",
+      "deal_value_usd": 1550000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlhBWi1yYU15Zi1EOTVRczJhM21fTVJKUUlKaUZRc21kSzVZSnd1MFAyMFVJRW1nUFZWU3AyVFhYME1WdkNfMWRoLVJSWHNYMnI4S1lFQ2U1X1BPM1hxckN0WkR2Q3dhbHNaVFA5QnJTd1NCNmFTanA3Zkx2RGx0RklGMERxT0xSdGZHZU1xb1RmN0RXSURvMEF6VEJ0UU5DMDRQUjVWN2dobDEwREl3?oc=5",
       "status": "reported",
       "source": "news"
     }
