@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T14:54:59.221393+00:00",
+  "last_updated": "2026-12-02T13:38:22.243375+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -3429,6 +3429,72 @@
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlhBWi1yYU15Zi1EOTVRczJhM21fTVJKUUlKaUZRc21kSzVZSnd1MFAyMFVJRW1nUFZWU3AyVFhYME1WdkNfMWRoLVJSWHNYMnI4S1lFQ2U1X1BPM1hxckN0WkR2Q3dhbHNaVFA5QnJTd1NCNmFTanA3Zkx2RGx0RklGMERxT0xSdGZHZU1xb1RmN0RXSURvMEF6VEJ0UU5DMDRQUjVWN2dobDEwREl3?oc=5",
       "status": "reported",
       "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "EVERSANA and Apnimed Form Strategic Partnership to Support Launch Preparation for AD109, an Investigational Treatment for Obstructive Sleep Apnea",
+      "acquirer": null,
+      "date": "02 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/eversana-and-apnimed-form-strategic-partnership-to-support-launch-preparation-for-ad109-an-investigational-treatment-for-obstructive-sleep-apnea-302954659.html",
+      "status": "reported"
+    },
+    {
+      "target": "WuXi Biologics Expands Global Manufacturing Network with Hangzhou Site Acquisition to Meet Strong Market Demand, Increasing DS Capacity by 20% and DP Facilities to 21",
+      "acquirer": null,
+      "date": "02 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/wuxi-biologics-expands-global-manufacturing-network-with-hangzhou-site-acquisition-to-meet-strong-market-demand-increasing-ds-capacity-by-20-and-dp-facilities-to-21-302954783.html",
+      "status": "reported"
     }
   ]
 }
