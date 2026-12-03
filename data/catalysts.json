@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T13:38:22.243375+00:00",
+  "last_updated": "2026-12-03T17:55:35.581444+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -3354,14 +3354,16 @@
       "source": "news"
     },
     {
-      "target": "METiS Therapeutics Partners with Biogen on Muscle-Targeted LNP Therapies, Potential Milestone Payments of About $500 Million",
-      "acquirer": null,
+      "target": "METiS TechBio (Research Collaboration and Global Rights)",
+      "acquirer": "Biogen",
+      "status": "Licensing",
       "date": "30 Nov 2026",
       "deal_value_usd": 500000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "Upfront Not disclosed / Approximately US$500M further milestones, plus initial payments and royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Multiple therapeutic areas; specific indications not disclosed",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8xX1V0Y2hkM3djU212Z2s4S2Z1UjIzM1pXbTdqR3ZJcjcwU1ZYUFhMMl9zNkc2ckhKaVBPazhobUthVXFxVHgtZ0R0VXFRS2lsUnc1aFBoT3VDUHZGTllqSUFuTWY5OFJSMDNxRTF0MEN1Xy0yakE?oc=5",
-      "status": "reported",
-      "source": "news"
+      "source": "biobucks"
     },
     {
       "target": "Eli Lilly",
@@ -3421,14 +3423,16 @@
       "status": "reported"
     },
     {
-      "target": "Shionogi to Acquire UK Biotech F2G for Up to $1.55 Billion",
+      "target": "Shionogi",
       "acquirer": "Shionogi",
+      "status": "Private",
       "date": "01 Dec 2026",
       "deal_value_usd": 1550000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "Up to US$1.55B",
+      "premium": "Not disclosed",
+      "therapeutic_area": "Infectious disease / Invasive fungal infections",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORlhBWi1yYU15Zi1EOTVRczJhM21fTVJKUUlKaUZRc21kSzVZSnd1MFAyMFVJRW1nUFZWU3AyVFhYME1WdkNfMWRoLVJSWHNYMnI4S1lFQ2U1X1BPM1hxckN0WkR2Q3dhbHNaVFA5QnJTd1NCNmFTanA3Zkx2RGx0RklGMERxT0xSdGZHZU1xb1RmN0RXSURvMEF6VEJ0UU5DMDRQUjVWN2dobDEwREl3?oc=5",
-      "status": "reported",
-      "source": "news"
+      "source": "biobucks"
     },
     {
       "target": "Eli Lilly",
@@ -3495,6 +3499,104 @@
       "therapeutic_area": "Other Biotech",
       "link": "https://www.prnewswire.com/news-releases/wuxi-biologics-expands-global-manufacturing-network-with-hangzhou-site-acquisition-to-meet-strong-market-demand-increasing-ds-capacity-by-20-and-dp-facilities-to-21-302954783.html",
       "status": "reported"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Biolojic Design (Multi-Target Discovery and Development Collaboration)",
+      "acquirer": "Eli Lilly",
+      "status": "Licensing",
+      "date": "01 Dec 2026",
+      "deal_value_usd": 1000000000.0,
+      "deal_value_text": "Upfront Not disclosed / Potentially over US$1B in milestones, plus upfront, equity and royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Not disclosed",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "CobiCure Rescues a Promising Childhood Cancer Drug the Market Left Behind",
+      "acquirer": null,
+      "date": "03 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Oncology",
+      "link": "https://www.prnewswire.com/news-releases/cobicure-rescues-a-promising-childhood-cancer-drug-the-market-left-behind-302955743.html",
+      "status": "reported"
+    },
+    {
+      "target": "Apotex announces exclusive licensing agreement with Tenpoint Therapeutics for YUVEZZI™ in Canada",
+      "acquirer": null,
+      "date": "03 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/apotex-announces-exclusive-licensing-agreement-with-tenpoint-therapeutics-for-yuvezzi-in-canada-302955948.html",
+      "status": "reported"
+    },
+    {
+      "target": "AMCO United to Acquire 19% Stake in QuantModE Biotech For HK$51 Million",
+      "acquirer": "AMCO United",
+      "date": "02 Dec 2026",
+      "deal_value_usd": 51000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdTlRTGNwTFNwOU5OcFRFOFBWb2NsS241MWptTnpJNGdvVWcxTEd3ckpJSmp2b3RvNEE4M1N5dk54X3dFUUV2LS1TTHNJX0t6SnhYN0hYM3RVMkRtcWhPSnh0QWljNG1seGVGdDJCbHJPYXUxUzk0bF91Ymp3eUkzTjloUE41S0hEcHNZWmNLd21JM2tzS0pXN25Jc2JLOWRCSjQ0d1c0RlEyTmZpYXZKckk3TnI1WjVOZUlRYVR4Z2I?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "What Could Telix Pharmaceuticals (ASX:TLX) Gain From Its $1.65 Billion Acquisition?",
+      "acquirer": null,
+      "date": "03 Dec 2026",
+      "deal_value_usd": 1650000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOU2hLWlVCTG5WbExwcGxXa1U0VWdZUW9GMTRJMUVldnNhVmI2YWFGenFQQlFkT1RKUG5YSDQwZER2MHMwNTRrQVgyZEJIdHFDcFdKS2lYSkNxNEhVUEpNNlQ2NzZ2T2FpWHY2c3IzVklnT3ZDbkg0bEpieFZWV1pNekdYZk9uRnlPSkFWcE53MG9Za3FwdTZvdDBWRzFzRXRhSV9yMFh5UTk0VFgxTGlJUC1manV6NzZSckliQTZ3eGd6dWt6MjJ6cUJ1NkF1YzFfS1EtdFN3MVJ6OFF0MnBBUXpIa29HYVZtSzNuZUJXQ2VlOFZj0gH0AUFVX3lxTE5TaEtaVUJMblZsTHBwbFdrVTRVZ1lRb0YxNEkxRWV2c2FWYjZhYUZ6cVBCUWRPVEpQblhINDBkRHYwczA1NGtBWDJkQkh0cUNwV0pLaVhKQ3E0SFVQSk02VDY3NnZPYWlYdjZzcjNWSWdPdkNuSDRsSmJ4VlZXWk16R1hmT25GeU9KQVZwTncwb1lrcXB1Nm90MFZHMXNFdGFJX3IwWHlROTRUWDFMaUlQLWZqdXo3NlJySWJBNnd4Z3p1a3oyMnpxQnU2QXVjMV9LUS10U3cxUno4UXQycEFRekhrb0dhVm1LM25lQldDZWU4VmM?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
