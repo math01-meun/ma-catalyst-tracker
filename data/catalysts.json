@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06T22:40:51.519355+00:00",
+  "last_updated": "2026-12-07T06:52:58.190466+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -3655,6 +3655,54 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNV1dFSVdTWWUtYnJsVS11Z3hKWDgwbEdZUlRtWUNtVW9zb09mQjFZcUx0S0Z4Mm4tMmxzNUcxdzNHRGIzdVhGamNSVWdqeUFGUXY4SW1XNTRoNy1BTGp3X01GUzlGaXZVQ29qWGFKTGxCYnltVElocG1qQ2Z1cVhHOVBVdHJBYjJQSWtib1FueEEzejJqRTRSSHlPQ00wdl9EUVRNLWZwU3h4ekxSdFQ0SnAteWFrSTRQN2dIVzVKbGtoVlhUa3ZXbW9OdmdtaXNtZDVuemJ3RdIB1wFBVV95cUxNV1dFSVdTWWUtYnJsVS11Z3hKWDgwbEdZUlRtWUNtVW9zb09mQjFZcUx0S0Z4Mm4tMmxzNUcxdzNHRGIzdVhGamNSVWdqeUFGUXY4SW1XNTRoNy1BTGp3X01GUzlGaXZVQ29qWGFKTGxCYnltVElocG1qQ2Z1cVhHOVBVdHJBYjJQSWtib1FueEEzejJqRTRSSHlPQ00wdl9EUVRNLWZwU3h4ekxSdFQ0SnAteWFrSTRQN2dIVzVKbGtoVlhUa3ZXbW9OdmdtaXNtZDVuemJ3RQ?oc=5",
       "status": "reported",
       "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
     },
     {
       "target": "Eli Lilly",
