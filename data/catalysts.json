@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T06:52:58.190466+00:00",
+  "last_updated": "2026-12-07T21:30:09.707616+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -2184,13 +2184,16 @@
       "status": "reported"
     },
     {
-      "target": "Jazz Pharmaceuticals Announces Third Quarter 2026 Financial Results",
-      "acquirer": null,
-      "date": "02 Nov 2026",
-      "deal_value_usd": 1200000000.0,
-      "therapeutic_area": "Other Biotech",
+      "target": "Mabworks + KYinno (Proposed Exclusive License / NewCo)",
+      "acquirer": "Bravera Bio",
+      "status": "Licensing",
+      "date": "04 Nov 2026",
+      "deal_value_usd": 1195000000.0,
+      "deal_value_text": "Upfront US$25M cash + approximately US$35M equity / Up to US$1.195B, plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Multiple myeloma",
       "link": "https://www.prnewswire.com/news-releases/jazz-pharmaceuticals-announces-third-quarter-2026-financial-results-302926800.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
       "target": "Waters Acquires MOBILion Systems, Bringing Advanced Ion-Mobility Separation to its Mass Spectrometry Portfolio with the Speed and Resolution AI Workflows Require for Proteomics Biomarker Discovery",
@@ -3991,6 +3994,95 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Genesis Molecular AI (Discovery Collaboration Expansion)",
+      "acquirer": "Gilead",
+      "status": "Licensing",
+      "date": "02 Dec 2026",
+      "deal_value_usd": 1300000000.0,
+      "deal_value_text": "Upfront US$25M / Up to US$1.3B milestones across all five targets, plus upfront and royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Not disclosed",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Halozyme Announces Global Collaboration and License Agreement with AbbVie to Develop Subcutaneous Formulations for Multiple Immunology Targets Using its ENHANZE® Technology",
+      "acquirer": null,
+      "date": "07 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Immunology",
+      "link": "https://www.prnewswire.com/news-releases/halozyme-announces-global-collaboration-and-license-agreement-with-abbvie-to-develop-subcutaneous-formulations-for-multiple-immunology-targets-using-its-enhanze-technology-302958429.html",
+      "status": "reported"
+    },
+    {
+      "target": "A $67.9M financing agreement is part of the deal for Skye Bioscience (SKYE) to acquire Redx Pharma.",
+      "acquirer": "A $67.9M financing agreement is part of the deal for Skye Bioscience (SKYE)",
+      "date": "07 Dec 2026",
+      "deal_value_usd": 67900000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWGU3cTEwdFR6ekVPdzMxWUNRVFFPRmFRamJYeWdYbEVtckEwRE8weXlsWHBidlpKdVJvRHZkWTcyeEI0UnpJRWstWkNWQ3JfWWNVZHhJaFctV011WHgyNS1CUFJqMF9XS1k2Rk11QUZJVmlDV2N6Y1R3ajJkdlhHemR5WDhmZzFpemxlZlNneGladUdkSG1HUHVxOHNyLW92RTNkUWdwRmE5LU1WeDNQVlZZbVY5ZUZpb0JsSEtRYXVwY00?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "Zydus to acquire global rights to Richter's biosimilar of $1.5 billion drug",
+      "acquirer": "Zydus",
+      "date": "07 Dec 2026",
+      "deal_value_usd": 1500000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzFlajVaa3Vob29FVThsdzlhb0t4RFBkQy0wRjdHRVRJTGZHWXMteTMybHhmMEZwNzNwdUp0M1VMXzctNy1FZ05HZENQY2xWSVF1ZkJoTV9mTDFMWElCd3JfbUZjU3htbENDcFNXc0s0dklXUUFiVXg4bnJjQnoyamtqYnZLMmVZem9aRGVfYS1PclRkQXZ5dFk4djJJZTMzalpWOUVjSGpZQV85Q1E3anRDQXVrZXhLak1yY1lYTGRxUURsU2RMU21KNNIB0AFBVV95cUxOYU9pVXpxVnB0Y2RwSXU3YzFnUk1WdFEzbmVSLVhLZ2p5OGJCSzZ5RERxY09mMzBhajBYa080NEZpOHhVSVVDZDZXMkVHTXdCT3luQ0NyU1JHNU9fbXBjZnBqcXJ1eUZaRzJLQ2p5RV9EUFp3ckxmR2VRLWZkQkdVMm5ReGZFa3E0VFFMbGNacVZrZmVrOVpBRU1uenQ1dU5PdHpZd25TV0pqbkxSQXJNdmFKLWNNUERqcEFfZHBGUGNXYnJRZEFJR0FDX0pRZjUy?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
