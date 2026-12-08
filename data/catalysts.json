@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T10:13:12.173373+00:00",
+  "last_updated": "2026-12-08T23:15:24.884004+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -4175,6 +4175,90 @@
       "deal_value_usd": null,
       "therapeutic_area": "Other Biotech",
       "link": "https://www.globenewswire.com/news-release/2026/12/01/3413377/0/fr/essilorluxottica-finalise-l-acquisition-de-mazzucchelli-un-investissement-cl%C3%A9-dans-les-mat%C3%A9riaux-d-avenir-pour-la-lunetterie.html",
+      "status": "reported"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Talawar Therapeutics Completes Business Combination with JATT II Acquisition Corp",
+      "acquirer": null,
+      "date": "08 Dec 2026",
+      "deal_value_usd": 283400000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/08/3417811/0/en/talawar-therapeutics-completes-business-combination-with-jatt-ii-acquisition-corp.html",
+      "status": "reported"
+    },
+    {
+      "target": "GMT Venture Partners Completes Acquisition of Mass Cytometry Business from Standard BioTools",
+      "acquirer": "GMT Venture Partners",
+      "date": "08 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/08/3417410/0/en/gmt-venture-partners-completes-acquisition-of-mass-cytometry-business-from-standard-biotools.html",
+      "status": "reported"
+    },
+    {
+      "target": "Treeline Biosciences Completes Reverse Merger with Standard BioTools",
+      "acquirer": null,
+      "date": "08 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/08/3417400/0/en/treeline-biosciences-completes-reverse-merger-with-standard-biotools.html",
+      "status": "reported"
+    },
+    {
+      "target": "Denis Arsenault Files Early Warning Report",
+      "acquirer": null,
+      "date": "08 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/08/3417860/0/en/denis-arsenault-files-early-warning-report.html",
       "status": "reported"
     }
   ]
