@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07T21:30:09.707616+00:00",
+  "last_updated": "2026-12-08T10:13:12.173373+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -4083,6 +4083,99 @@
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTzFlajVaa3Vob29FVThsdzlhb0t4RFBkQy0wRjdHRVRJTGZHWXMteTMybHhmMEZwNzNwdUp0M1VMXzctNy1FZ05HZENQY2xWSVF1ZkJoTV9mTDFMWElCd3JfbUZjU3htbENDcFNXc0s0dklXUUFiVXg4bnJjQnoyamtqYnZLMmVZem9aRGVfYS1PclRkQXZ5dFk4djJJZTMzalpWOUVjSGpZQV85Q1E3anRDQXVrZXhLak1yY1lYTGRxUURsU2RMU21KNNIB0AFBVV95cUxOYU9pVXpxVnB0Y2RwSXU3YzFnUk1WdFEzbmVSLVhLZ2p5OGJCSzZ5RERxY09mMzBhajBYa080NEZpOHhVSVVDZDZXMkVHTXdCT3luQ0NyU1JHNU9fbXBjZnBqcXJ1eUZaRzJLQ2p5RV9EUFp3ckxmR2VRLWZkQkdVMm5ReGZFa3E0VFFMbGNacVZrZmVrOVpBRU1uenQ1dU5PdHpZd25TV0pqbkxSQXJNdmFKLWNNUERqcEFfZHBGUGNXYnJRZEFJR0FDX0pRZjUy?oc=5",
       "status": "reported",
       "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "China SXT Pharmaceuticals Inc. Announces $5 Million Registered Direct Offering",
+      "acquirer": null,
+      "date": "07 Dec 2026",
+      "deal_value_usd": 5000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/07/3416784/0/en/china-sxt-pharmaceuticals-inc-announces-5-million-registered-direct-offering.html",
+      "status": "reported"
+    },
+    {
+      "target": "Cytokinetics and Medison Announce Transformative Commercialization Collaboration to Bring MYQORZO® (aficamten) to Patients Across Global Markets",
+      "acquirer": "Cytokinetics",
+      "date": "08 Dec 2026",
+      "deal_value_usd": 485000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/08/3416936/35409/en/cytokinetics-and-medison-announce-transformative-commercialization-collaboration-to-bring-myqorzo-aficamten-to-patients-across-global-markets.html",
+      "status": "reported"
+    },
+    {
+      "target": "Sernova and Seraxis Provide Update on Merger to Form BetaNova Biotherapeutics",
+      "acquirer": null,
+      "date": "30 Nov 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/11/30/3411787/0/en/sernova-and-seraxis-provide-update-on-merger-to-form-betanova-biotherapeutics.html",
+      "status": "reported"
+    },
+    {
+      "target": "EssilorLuxottica completes the acquisition of Mazzucchelli and invests in the future of eyewear materials",
+      "acquirer": null,
+      "date": "01 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/01/3413377/0/en/essilorluxottica-completes-the-acquisition-of-mazzucchelli-and-invests-in-the-future-of-eyewear-materials.html",
+      "status": "reported"
+    },
+    {
+      "target": "EssilorLuxottica finalise l'acquisition de Mazzucchelli,  un investissement clé dans les matériaux d’avenir pour la lunetterie",
+      "acquirer": null,
+      "date": "01 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/01/3413377/0/fr/essilorluxottica-finalise-l-acquisition-de-mazzucchelli-un-investissement-cl%C3%A9-dans-les-mat%C3%A9riaux-d-avenir-pour-la-lunetterie.html",
+      "status": "reported"
     }
   ]
 }
