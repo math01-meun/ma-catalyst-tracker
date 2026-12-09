@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08T23:15:24.884004+00:00",
+  "last_updated": "2026-12-09T10:14:05.426111+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -4260,6 +4260,54 @@
       "therapeutic_area": "Other Biotech",
       "link": "https://www.globenewswire.com/news-release/2026/12/08/3417860/0/en/denis-arsenault-files-early-warning-report.html",
       "status": "reported"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
     }
   ]
 }
