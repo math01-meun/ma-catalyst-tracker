@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09T10:14:05.426111+00:00",
+  "last_updated": "2026-12-10T02:35:00.086750+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -4308,6 +4308,109 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Ribo Reaches Strategic Collaboration with Sobi for siRNA Therapeutics Targeting Rare Haematology, Nephrology and Cardiometabolic Diseases",
+      "acquirer": null,
+      "date": "10 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Cardiovascular / Metabolic",
+      "link": "https://www.prnewswire.com/news-releases/ribo-reaches-strategic-collaboration-with-sobi-for-sirna-therapeutics-targeting-rare-haematology-nephrology-and-cardiometabolic-diseases-302962653.html",
+      "status": "reported"
+    },
+    {
+      "target": "Ribo Reaches Strategic Collaboration with Sobi for siRNA Therapeutics Targeting Rare Haematology, Nephrology and Cardiometabolic Diseases",
+      "acquirer": null,
+      "date": "10 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Cardiovascular / Metabolic",
+      "link": "https://www.prnewswire.com/news-releases/ribo-reaches-strategic-collaboration-with-sobi-for-sirna-therapeutics-targeting-rare-haematology-nephrology-and-cardiometabolic-diseases-302962621.html",
+      "status": "reported"
+    },
+    {
+      "target": "Sobi enters strategic partnership with Ribo with USD 100 million upfront to advance six siRNA programmes in haematology, nephrology and cardiometabolic diseases",
+      "acquirer": null,
+      "date": "09 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Cardiovascular / Metabolic",
+      "link": "https://www.prnewswire.com/news-releases/sobi-enters-strategic-partnership-with-ribo-with-usd-100-million-upfront-to-advance-six-sirna-programmes-in-haematology-nephrology-and-cardiometabolic-diseases-302962469.html",
+      "status": "reported"
+    },
+    {
+      "target": "Sobi enters strategic partnership with Ribo with USD 100 million upfront to advance six siRNA programmes in haematology, nephrology and cardiometabolic diseases",
+      "acquirer": null,
+      "date": "09 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Cardiovascular / Metabolic",
+      "link": "https://www.prnewswire.com/news-releases/sobi-enters-strategic-partnership-with-ribo-with-usd-100-million-upfront-to-advance-six-sirna-programmes-in-haematology-nephrology-and-cardiometabolic-diseases-302962466.html",
+      "status": "reported"
+    },
+    {
+      "target": "Zydus and Polpharma Biologics sign exclusive license, supply and commercialization agreement for proposed guselkumab biosimilar in the US and Canada",
+      "acquirer": "Zydus",
+      "date": "09 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/zydus-and-polpharma-biologics-sign-exclusive-license-supply-and-commercialization-agreement-for-proposed-guselkumab-biosimilar-in-the-us-and-canada-302962108.html",
+      "status": "reported"
+    },
+    {
+      "target": "Roche Acquires Progentos Therapeutics for $1.45 Billion",
+      "acquirer": "Roche",
+      "date": "09 Dec 2026",
+      "deal_value_usd": 1450000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3FHNWtCQ2Iyc01SM0YxVVp0U29EeEdPM3BENTVaOExuUzdIVmlrTzJ2dzItdVVLUE9VVlROUjlGLVVYQVRZSDNMX0IzaGdJcXVvaUw0WklTWHhXRk9yeVhQWE94NnFDTnkweUZLQjd1RGdkYndKN2dtdG4ybG9MNUZtRFpITWJL?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
