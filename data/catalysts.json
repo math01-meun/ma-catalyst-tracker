@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T02:35:00.086750+00:00",
+  "last_updated": "2026-12-10T19:19:53.444258+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -4409,6 +4409,92 @@
       "deal_value_usd": 1450000000.0,
       "therapeutic_area": "Other Biotech",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3FHNWtCQ2Iyc01SM0YxVVp0U29EeEdPM3BENTVaOExuUzdIVmlrTzJ2dzItdVVLUE9VVlROUjlGLVVYQVRZSDNMX0IzaGdJcXVvaUw0WklTWHhXRk9yeVhQWE94NnFDTnkweUZLQjd1RGdkYndKN2dtdG4ybG9MNUZtRFpITWJL?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Vanda Pharmaceuticals Rejects Unsolicited Acquisition Proposal from Bausch Health",
+      "acquirer": null,
+      "date": "10 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/vanda-pharmaceuticals-rejects-unsolicited-acquisition-proposal-from-bausch-health-302963597.html",
+      "status": "reported"
+    },
+    {
+      "target": "Bausch Health Announces Proposal to Acquire Vanda Pharmaceuticals for $7.00 Per Share in an All-Cash Transaction",
+      "acquirer": "Bausch Health Announces Proposal",
+      "date": "10 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/bausch-health-announces-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-in-an-all-cash-transaction-302962703.html",
+      "status": "reported"
+    },
+    {
+      "target": "BMS brings ‘new blood’ to Reblozyl franchise with $1.8B Halia acquisition",
+      "acquirer": null,
+      "date": "10 Dec 2026",
+      "deal_value_usd": 1800000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ21ndjhaOWZJam9lYW5ab0MzVDBWVlBlMThBY0NZVHpxMHpoN3RrZ1dvbm1KaW1lTktkMTdnUmZ3cFdUeUlTQmw4bGVMN3lWcUs4QU05b3Y3azlGdGNYWmEzTi1adnNiXzd6ZUpzdTVhY0VBM3o5UUROMklVVFRlVzMxdDZwbzRlbGRYdnpEcjR1Sk1UblhCclJ0Q09kYllRc2R3NGMybw?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "Sobi enters strategic partnership with Ribo with $100 million upfront",
+      "acquirer": null,
+      "date": "10 Dec 2026",
+      "deal_value_usd": 100000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWUhNRmI1dWNzeEdaRERrT29ZRUFXYzkzZU5uMmxSQ084d2ozVmI1eDZtalVacU9EcHg2NHVsdDlSU0JnN1NEbTkzRGJWUEEydFIyTC1qMjl1SmFYcUljYU8zeVo5cWUtNDlxU0hoTHZCVnR5anV2YV9GZjNzQk03cV9YQ0RCSURpa1A1N0EzTXBUeFUtRmdNU3VNWkFQblE0UkhDT3ByaDEwbmpzUnJNTkZB?oc=5",
       "status": "reported",
       "source": "news"
     }
