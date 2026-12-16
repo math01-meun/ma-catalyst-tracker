@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15T04:38:30.428383+00:00",
+  "last_updated": "2026-12-16T03:31:34.773076+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -4813,6 +4813,127 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Ribo and Bayer Launch Strategic Heart-Directed siRNA Collaboration",
+      "acquirer": null,
+      "date": "16 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Cardiovascular / Metabolic",
+      "link": "https://www.prnewswire.com/news-releases/ribo-and-bayer-launch-strategic-heart-directed-sirna-collaboration-302968603.html",
+      "status": "reported"
+    },
+    {
+      "target": "ERAD Therapeutics to Present at Biotech Showcase 2027 During J.P. Morgan Healthcare Conference Week",
+      "acquirer": null,
+      "date": "15 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Rare Disease",
+      "link": "https://www.prnewswire.com/news-releases/erad-therapeutics-to-present-at-biotech-showcase-2027-during-jp-morgan-healthcare-conference-week-302968188.html",
+      "status": "reported"
+    },
+    {
+      "target": "Blau Farmacêutica Signs International Licensing Agreement for Pembrolizumab Biosimilar, Paving the Way for Brazilian Biotechnology in the Global Market",
+      "acquirer": null,
+      "date": "15 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/blau-farmaceutica-signs-international-licensing-agreement-for-pembrolizumab-biosimilar-paving-the-way-for-brazilian-biotechnology-in-the-global-market-302966995.html",
+      "status": "reported"
+    },
+    {
+      "target": "Lynch Regenerative Medicine and Hugel, Inc. Announce Strategic Partnership to Expand Global Reach of rhPDGF-Based Regenerative Aesthetic Innovations",
+      "acquirer": "Lynch Regenerative Medicine",
+      "date": "15 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/lynch-regenerative-medicine-and-hugel-inc-announce-strategic-partnership-to-expand-global-reach-of-rhpdgf-based-regenerative-aesthetic-innovations-302967207.html",
+      "status": "reported"
+    },
+    {
+      "target": "Bausch Health Reaffirms Proposal to Acquire Vanda Pharmaceuticals for $7.00 per Share",
+      "acquirer": "Bausch Health Reaffirms Proposal",
+      "date": "15 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/bausch-health-reaffirms-proposal-to-acquire-vanda-pharmaceuticals-for-7-00-per-share-302967256.html",
+      "status": "reported"
+    },
+    {
+      "target": "Novavax Announces that Pfizer has Exercised its Second Field Option Under Matrix-M® Adjuvant License Agreement",
+      "acquirer": null,
+      "date": "15 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/novavax-announces-that-pfizer-has-exercised-its-second-field-option-under-matrix-m-adjuvant-license-agreement-302966922.html",
+      "status": "reported"
+    },
+    {
+      "target": "Monarch Quantum Secures $40M from Quantinuum to Strengthen U.S. Quantum Photonics Supply Chain",
+      "acquirer": null,
+      "date": "15 Dec 2026",
+      "deal_value_usd": 40000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/monarch-quantum-secures-40m-from-quantinuum-to-strengthen-us-quantum-photonics-supply-chain-302967323.html",
+      "status": "reported"
+    },
+    {
+      "target": "UK's AstraZeneca to acquire US biotech firm Rhythm in deal worth up to $11.2B",
+      "acquirer": "UK's AstraZeneca",
+      "date": "15 Dec 2026",
+      "deal_value_usd": 11200000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2V2d0hDejM5UDVsYjFWVDZJQWFtOEZyLWdBek5UUmdXOGFXbFd5U2lxSDh2ZkN1SXhOVVZJUjljdGc0bUtlX2JENU9Hdl91T0VxczNaQUJ0cWFlVE5NUDRaN0tubnBBS0ZLZkFDWUNQWEMyRUZBQVVBcHh6Rk04TnJkMkpraHg4Zl9ESVFOb3FVNG5Eb3FpMHdiNEFLY2FVSjBkaFhaWDEyTDRYdThSYWlmRnRDUQ?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
