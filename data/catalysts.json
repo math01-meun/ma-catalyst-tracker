@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T22:56:18.036316+00:00",
+  "last_updated": "2026-12-17T05:00:05.276865+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -5040,6 +5040,54 @@
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnVINWVoM1N2OFQxeV9aNzZuZXQ2NkFaVUpSVVI3RXVlNllDVnRzT0ZBbkdWV1lMUGRiMHJJWklBRWo1blNLZUE3Y0RMeUhxRE96akhnNW1JUWJFaFNvclVfODdfX2hCTkhmYVV0eG02ZWEzcGVDSjNaYXhXZlkyeFdGU3lkUVJWcGR3SkY1OGNKSC03X1ZzSU03UFZaeXJPaUVYSHdrU2duSlFfZU5TREprNTVmUGNENzN5TThQRF8xRGFQanYxZA?oc=5",
       "status": "reported",
       "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
     }
   ]
 }
