@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T05:00:05.276865+00:00",
+  "last_updated": "2026-12-17T14:55:55.659291+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -5088,6 +5088,73 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "HK inno.N and Menarini Group Sign Licensing Agreement for Tegoprazan, a Novel Gastroesophageal Reflux Medicine, to be Commercialized in 47 Countries Across Europe, Turkey, and Selected CIS Countries",
+      "acquirer": "HK inno.N",
+      "date": "17 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/hk-innon-and-menarini-group-sign-licensing-agreement-for-tegoprazan-a-novel-gastroesophageal-reflux-medicine-to-be-commercialized-in-47-countries-across-europe-turkey-and-selected-cis-countries-302970694.html",
+      "status": "reported"
+    },
+    {
+      "target": "Slate Medicines Completes Merger With Fulcrum, Raises $245 Million To Advance Migraine Pipeline",
+      "acquirer": null,
+      "date": "16 Dec 2026",
+      "deal_value_usd": 245000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSWhfdHhmbm1BZ3puelJOcFZhbW1NYVIzT2FyX29reFYwaWExUWdoMVhJTWI2dTl4dndCSVg0QnB1cUtYQlNLUk91RUd1dEV1dDZmT1JyckJEcDB0UXJZQTd4UG5zTEl3M1V5czhMcjdYWHpLSldwUWdyc25qU3FNVlVwZzNjc3kzc0hGc2lXazJnQ0wzdmlPTWQ4TjVadkhHWldITWwzZy1qRm04VThQdmNmU2hnZXl2?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
