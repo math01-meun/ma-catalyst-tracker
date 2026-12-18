@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T14:45:52.868535+00:00",
+  "last_updated": "2026-12-18T20:22:32.082750+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -4142,13 +4142,16 @@
       "status": "reported"
     },
     {
-      "target": "Cytokinetics and Medison Announce Transformative Commercialization Collaboration to Bring MYQORZO® (aficamten) to Patients Across Global Markets",
+      "target": "Medison (Regional Commercialisation Collaboration)",
       "acquirer": "Cytokinetics",
+      "status": "Licensing",
       "date": "08 Dec 2026",
-      "deal_value_usd": 485000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_usd": 585000000.0,
+      "deal_value_text": "Upfront US$100M / Up to US$585M, plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Cardiovascular / Obstructive hypertrophic cardiomyopathy",
       "link": "https://www.globenewswire.com/news-release/2026/12/08/3416936/35409/en/cytokinetics-and-medison-announce-transformative-commercialization-collaboration-to-bring-myqorzo-aficamten-to-patients-across-global-markets.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
       "target": "Sernova and Seraxis Provide Update on Merger to Form BetaNova Biotherapeutics",
@@ -4358,13 +4361,16 @@
       "source": "biobucks"
     },
     {
-      "target": "Ribo Reaches Strategic Collaboration with Sobi for siRNA Therapeutics Targeting Rare Haematology, Nephrology and Cardiometabolic Diseases",
-      "acquirer": null,
-      "date": "10 Dec 2026",
-      "deal_value_usd": null,
-      "therapeutic_area": "Cardiovascular / Metabolic",
+      "target": "Ribo / Ribocure (Multi-Programme Option and License)",
+      "acquirer": "Sobi",
+      "status": "Licensing",
+      "date": "09 Dec 2026",
+      "deal_value_usd": 4400000000.0,
+      "deal_value_text": "Upfront US$100M / Up to US$2.7B for six programmes; up to US$4.4B if expanded to ten, plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Haematology / Nephrology / Cardiometabolic disease",
       "link": "https://www.prnewswire.com/news-releases/ribo-reaches-strategic-collaboration-with-sobi-for-sirna-therapeutics-targeting-rare-haematology-nephrology-and-cardiometabolic-diseases-302962653.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
       "target": "Ribo Reaches Strategic Collaboration with Sobi for siRNA Therapeutics Targeting Rare Haematology, Nephrology and Cardiometabolic Diseases",
@@ -4403,14 +4409,16 @@
       "status": "reported"
     },
     {
-      "target": "Roche Acquires Progentos Therapeutics for $1.45 Billion",
+      "target": "Roche",
       "acquirer": "Roche",
+      "status": "Private",
       "date": "09 Dec 2026",
       "deal_value_usd": 1450000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "$1.45B",
+      "premium": "Not disclosed",
+      "therapeutic_area": "Neuroscience / Multiple sclerosis",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNd3FHNWtCQ2Iyc01SM0YxVVp0U29EeEdPM3BENTVaOExuUzdIVmlrTzJ2dzItdVVLUE9VVlROUjlGLVVYQVRZSDNMX0IzaGdJcXVvaUw0WklTWHhXRk9yeVhQWE94NnFDTnkweUZLQjd1RGdkYndKN2dtdG4ybG9MNUZtRFpITWJL?oc=5",
-      "status": "reported",
-      "source": "news"
+      "source": "biobucks"
     },
     {
       "target": "Eli Lilly",
@@ -4479,14 +4487,16 @@
       "status": "reported"
     },
     {
-      "target": "BMS brings ‘new blood’ to Reblozyl franchise with $1.8B Halia acquisition",
-      "acquirer": null,
+      "target": "Bristol Myers Squibb",
+      "acquirer": "Bristol Myers Squibb",
+      "status": "Private",
       "date": "10 Dec 2026",
       "deal_value_usd": 1800000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "$1.8B plus unquantified contingent consideration",
+      "premium": "Not disclosed",
+      "therapeutic_area": "Haematology / Lower-risk myelodysplastic syndromes",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ21ndjhaOWZJam9lYW5ab0MzVDBWVlBlMThBY0NZVHpxMHpoN3RrZ1dvbm1KaW1lTktkMTdnUmZ3cFdUeUlTQmw4bGVMN3lWcUs4QU05b3Y3azlGdGNYWmEzTi1adnNiXzd6ZUpzdTVhY0VBM3o5UUROMklVVFRlVzMxdDZwbzRlbGRYdnpEcjR1Sk1UblhCclJ0Q09kYllRc2R3NGMybw?oc=5",
-      "status": "reported",
-      "source": "news"
+      "source": "biobucks"
     },
     {
       "target": "Sobi enters strategic partnership with Ribo with $100 million upfront",
@@ -4863,13 +4873,16 @@
       "source": "biobucks"
     },
     {
-      "target": "Ribo and Bayer Launch Strategic Heart-Directed siRNA Collaboration",
-      "acquirer": null,
+      "target": "Ribo / Ribocure (Multi-Target Research Collaboration and License)",
+      "acquirer": "Bayer",
+      "status": "Licensing",
       "date": "16 Dec 2026",
-      "deal_value_usd": null,
-      "therapeutic_area": "Cardiovascular / Metabolic",
+      "deal_value_usd": 1168400000.0,
+      "deal_value_text": "Upfront €34M upfront and near-term combined; split undisclosed / Up to €1.034B for two initial programmes, plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Cardiovascular disease",
       "link": "https://www.prnewswire.com/news-releases/ribo-and-bayer-launch-strategic-heart-directed-sirna-collaboration-302968603.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
       "target": "ERAD Therapeutics to Present at Biotech Showcase 2027 During J.P. Morgan Healthcare Conference Week",
@@ -4926,61 +4939,15 @@
       "status": "reported"
     },
     {
-      "target": "UK's AstraZeneca to acquire US biotech firm Rhythm in deal worth up to $11.2B",
-      "acquirer": "UK's AstraZeneca",
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Public",
       "date": "15 Dec 2026",
       "deal_value_usd": 11200000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "$11.2B",
+      "premium": "48% upfront premium to the unaffected 3 November close; 64% including the maximum CVR",
+      "therapeutic_area": "Rare disease / Genetic and hypothalamic obesity",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT2V2d0hDejM5UDVsYjFWVDZJQWFtOEZyLWdBek5UUmdXOGFXbFd5U2lxSDh2ZkN1SXhOVVZJUjljdGc0bUtlX2JENU9Hdl91T0VxczNaQUJ0cWFlVE5NUDRaN0tubnBBS0ZLZkFDWUNQWEMyRUZBQVVBcHh6Rk04TnJkMkpraHg4Zl9ESVFOb3FVNG5Eb3FpMHdiNEFLY2FVSjBkaFhaWDEyTDRYdThSYWlmRnRDUQ?oc=5",
-      "status": "reported",
-      "source": "news"
-    },
-    {
-      "target": "Eli Lilly",
-      "acquirer": "Eli Lilly",
-      "status": "Private",
-      "date": "16 Jun 2026",
-      "deal_value_usd": null,
-      "deal_value_text": "Not disclosed",
-      "premium": "N/A",
-      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
-      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
-      "source": "biobucks"
-    },
-    {
-      "target": "Pathos AI",
-      "acquirer": "Pathos AI",
-      "status": "Private",
-      "date": "06 May 2026",
-      "deal_value_usd": null,
-      "deal_value_text": "Not disclosed",
-      "premium": "N/A",
-      "therapeutic_area": "Oncology / Precision oncology",
-      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
-      "source": "biobucks"
-    },
-    {
-      "target": "Sensei Biotherapeutics",
-      "acquirer": "Sensei Biotherapeutics",
-      "status": "Private",
-      "date": "18 Feb 2026",
-      "deal_value_usd": null,
-      "deal_value_text": "Not disclosed",
-      "premium": "N/A",
-      "therapeutic_area": "Oncology / Tumor metabolism",
-      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
-      "source": "biobucks"
-    },
-    {
-      "target": "AstraZeneca",
-      "acquirer": "AstraZeneca",
-      "status": "Private",
-      "date": "13 Jan 2026",
-      "deal_value_usd": null,
-      "deal_value_text": "Undisclosed",
-      "premium": "N/A",
-      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
-      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
     },
     {
@@ -5032,14 +4999,64 @@
       "source": "biobucks"
     },
     {
-      "target": "GSK to acquire respiratory drug developer Clement Therapeutics for up to $1.4 billion",
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "GSK",
       "acquirer": "GSK",
+      "status": "Private",
       "date": "16 Dec 2026",
       "deal_value_usd": 1400000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "~$1.4B plus unquantified contingent consideration",
+      "premium": "Not disclosed",
+      "therapeutic_area": "Respiratory disease / COPD / Asthma",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOQnVINWVoM1N2OFQxeV9aNzZuZXQ2NkFaVUpSVVI3RXVlNllDVnRzT0ZBbkdWV1lMUGRiMHJJWklBRWo1blNLZUE3Y0RMeUhxRE96akhnNW1JUWJFaFNvclVfODdfX2hCTkhmYVV0eG02ZWEzcGVDSjNaYXhXZlkyeFdGU3lkUVJWcGR3SkY1OGNKSC03X1ZzSU03UFZaeXJPaUVYSHdrU2duSlFfZU5TREprNTVmUGNENzN5TThQRF8xRGFQanYxZA?oc=5",
-      "status": "reported",
-      "source": "news"
+      "source": "biobucks"
     },
     {
       "target": "Eli Lilly",
@@ -5380,6 +5397,102 @@
       "therapeutic_area": "Other Biotech",
       "link": "https://www.prnewswire.com/news-releases/addtronics-expands-packaging-automation-capabilities-with-acquisition-of-starview-packaging-machinery-302971348.html",
       "status": "reported"
+    },
+    {
+      "target": "Harmony Biosciences",
+      "acquirer": "Harmony Biosciences",
+      "status": "Private",
+      "date": "16 Dec 2026",
+      "deal_value_usd": 1135000000.0,
+      "deal_value_text": "$1.135B plus unquantified contingent consideration",
+      "premium": "Not disclosed",
+      "therapeutic_area": "Neuroscience / Epilepsy",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Frontier Medicines (Multi-Target Discovery Collaboration and License)",
+      "acquirer": "Chugai",
+      "status": "Licensing",
+      "date": "14 Dec 2026",
+      "deal_value_usd": 1046000000.0,
+      "deal_value_text": "Upfront US$20M / Up to US$1.046B, plus research funding and royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Apeiron Therapeutics (Global License)",
+      "acquirer": "Erasca",
+      "status": "Licensing",
+      "date": "14 Dec 2026",
+      "deal_value_usd": 520000000.0,
+      "deal_value_text": "Upfront US$80M cash, including US$7.5M withheld; plus US$170M equity / Up to US$520M, plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / MTAP-deleted solid tumours",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AC Immune (Global License)",
+      "acquirer": "Kiniksa Pharmaceuticals",
+      "status": "Licensing",
+      "date": "10 Dec 2026",
+      "deal_value_usd": 818300000.0,
+      "deal_value_text": "Upfront CHF48M (~US$56.4M) / Up to CHF697M (~US$818.3M), plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Immunology / Inflammation / CNS disease",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
     }
   ]
 }
