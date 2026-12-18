@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-17T20:22:05.299712+00:00",
+  "last_updated": "2026-12-18T04:27:54.577476+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -5203,6 +5203,126 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Werewolf Therapeutics Stockholders Approve All Proposals Related to Proposed Merger with Ambros Therapeutics",
+      "acquirer": null,
+      "date": "17 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Oncology",
+      "link": "https://www.globenewswire.com/news-release/2026/12/17/3424039/0/en/werewolf-therapeutics-stockholders-approve-all-proposals-related-to-proposed-merger-with-ambros-therapeutics.html",
+      "status": "reported"
+    },
+    {
+      "target": "Beyond Air Announces Closing of Sale of NeuroNOS Stake to UNIVO Pharmaceutical Industries",
+      "acquirer": null,
+      "date": "17 Dec 2026",
+      "deal_value_usd": 32500000.0,
+      "therapeutic_area": "Oncology",
+      "link": "https://www.globenewswire.com/news-release/2026/12/17/3424057/0/en/beyond-air-announces-closing-of-sale-of-neuronos-stake-to-univo-pharmaceutical-industries.html",
+      "status": "reported"
+    },
+    {
+      "target": "Press Release: Sanofi and Cheplapharm announce the signing of their strategic partnership agreement for mature medicines",
+      "acquirer": "Press Release: Sanofi",
+      "date": "17 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/17/3423931/0/en/press-release-sanofi-and-cheplapharm-announce-the-signing-of-their-strategic-partnership-agreement-for-mature-medicines.html",
+      "status": "reported"
+    },
+    {
+      "target": "Boundless Bio Provides Update on the Post Reverse Stock Split Trading Date",
+      "acquirer": null,
+      "date": "18 Dec 2026",
+      "deal_value_usd": 53500000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/18/3424163/0/en/boundless-bio-provides-update-on-the-post-reverse-stock-split-trading-date.html",
+      "status": "reported"
+    },
+    {
+      "target": "BioStem Technologies Amends BioTissue Asset Purchase Agreement, Eliminating Payment for Catalyze and Introducing Tiered Royalty Structure",
+      "acquirer": null,
+      "date": "16 Dec 2026",
+      "deal_value_usd": 25000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/16/3422466/0/en/biostem-technologies-amends-biotissue-asset-purchase-agreement-eliminating-payment-for-catalyze-and-introducing-tiered-royalty-structure.html",
+      "status": "reported"
+    },
+    {
+      "target": "PetMed Express Responds to SilverCape’s Announcement that it is Prepared to Submit a Revised Unsolicited Acquisition Proposal",
+      "acquirer": null,
+      "date": "10 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/10/3419091/10002/en/petmed-express-responds-to-silvercape-s-announcement-that-it-is-prepared-to-submit-a-revised-unsolicited-acquisition-proposal.html",
+      "status": "reported"
+    },
+    {
+      "target": "Rosemont Pharmaceuticals completes acquisition of Aytu BioPharma to accelerate US expansion",
+      "acquirer": "Rosemont Pharmaceuticals",
+      "date": "17 Dec 2026",
+      "deal_value_usd": 21000000000.0,
+      "therapeutic_area": "Neurology",
+      "link": "https://www.globenewswire.com/news-release/2026/12/17/3423598/0/en/rosemont-pharmaceuticals-completes-acquisition-of-aytu-biopharma-to-accelerate-us-expansion.html",
+      "status": "reported"
+    },
+    {
+      "target": "Fairmount Biotech Opportunities Corp. Announces Pricing of $75 Million Initial Public Offering",
+      "acquirer": null,
+      "date": "18 Dec 2026",
+      "deal_value_usd": 75000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/fairmount-biotech-opportunities-corp-announces-pricing-of-75-million-initial-public-offering-302971341.html",
+      "status": "reported"
     }
   ]
 }
