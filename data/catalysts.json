@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19T04:21:01.197513+00:00",
+  "last_updated": "2026-12-19T13:54:47.756680+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -5541,6 +5541,84 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Biotech Nearly Triples on Acquisition and $80 Million Financing",
+      "acquirer": null,
+      "date": "19 Dec 2026",
+      "deal_value_usd": 80000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZENFU0x4NkZwU2ZoYzNvcUs1OFd1NUlJS0E0aWlEcEpUaVgtbjh3WUctTGw0TktJSkFla2V0SEg3N1NWQ3NDclpnV29EQ3FJcW9YWENZRVVCM29QOHV1RFRaUGN3V0d2RzJaczViM05HLWV4d0FTb3MxdmV0Uk8teFJZS3dxQ0V6QXAtYXVnOXZoazY1VHJGQ0xoeHdhRzR5Y1dTQjZFNWJPSGRralJQcmdzMmZmblhYV2R1N252cXF0aE9OZzJFOURYZjlydU5iWVNJN1NQbkljVmJpdlViWXBPT2w4Qzln?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know",
+      "acquirer": "Aurobindo Pharma's US arm",
+      "date": "19 Dec 2026",
+      "deal_value_usd": 115500000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcDRNWnJtZDdnbGVVRFREVzJTRXlSUzJlWW9YMGpVM1owSk5Kdk1PUTVkRjItdUZHOWpGdFdod2N4V19JVXhCVmQ4THdBVGRCZWlfdVpQTTdtQ09tQ0FJM3ptYUpfU2oxSW43X2FTVDVmR1l4dVpTUUlsc2tEQnZadUhxd1BPRV9KTk5XZTlubVVBRThZT1k2NXdqdGV5cFhVbW92ZE5GSFY3N1I0a2NSSkNwcXp1QW5lN1VvYmNsSWM1TWVVRkthTy1VLUhWZ2lOT3ZjZW4tVE9BeXBXYnBEekJBOWtxUkxIU0ZwZFgzSmh1TXdRd3BvVnJTellpNDlEbzRsWNIBigJBVV95cUxNSk9tdENPb1AtbEpCdy1XNGpuTzdYM1ZWUGhEQVF6ZXloS09nelkyVVNLelE1cjFsaDR3dUVyS3VKTWJ4Y0VNWTFrSXg4VlYyS0RfYWJDQTMtNnBrZWJManFXcnpEUnduLXV6bWJWbWYxTzN5a3JCYnA5QlF6NW1HVDgtR2xzZndvX2NYZnB6Y3QwSEw4OTBHYXhzc0VHOU05N0dlT0p5UHFMN09PbE1oSFZISTY3Q1A5Q0pYTDAyVjh2dlFwaE5wRnNzNXhSWWhmem94Rlc1VEFteXY5YmlZbHpoZ3NLZjVHdDZwaHo4dUdiSnU4T2NSY0FKbDh1eHA1dnFxOHcta245Zw?oc=5",
+      "status": "reported",
+      "source": "news"
+    },
+    {
+      "target": "Aurobindo Pharma Acquires 70% Stake In US Wellness Firm, $165 Million Deal To Boost Consumer Health Business",
+      "acquirer": "Aurobindo Pharma",
+      "date": "19 Dec 2026",
+      "deal_value_usd": 165000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWURrRktKalhnbG4zWlFJcGhvMjZrTUg4bGdUSE1VRXYzSTFEQXNLOE1nckdsVVF4eGlxR0hZLXhBUlNNa3JZR1hRUXhGV2RXTkdTM2ZjWmpCVUlOSU9HOFBUVXNNajJMWlpzZTJNekg0YXdKZHhPaGVVbU1mSk9zR1QtVzRlSkNSeEhnWGNkNzZGNnkwaTNONUZZOVhHa1BQX25uZzdlZ0ZNVkFJWXZERWRESkVMRUlDYzVKTGJkdUN6YjFwMS1NbDB6UXlRN05OX3BTdXdxT1doZDNlYXZr0gHkAUFVX3lxTFBzc05iQTBZTUoyVWlTR0dzU19NZmlfX0N3S1pURy1nU3JhVlR2aUdvc0F6UldIUU54aV92WThlSzJDZWxITHNib0pCUGo0M3owYnhVUktxQkNXc2dURU15UkN4cHRJLXBQYU1XcTBNN05RR3I5MnZsZ3l4RF9CVElJLTZtS1U3ajhueGxWa3djUHpiLUdYNng2N01NX0FPLXJzVEJmOXptWGVlMFdyWVhYcDdnemNKWGpvYmlZZVZVeTlCMkJWYjF5QzJYaGRrRk8zajlNSVVqdlljMFlQVUhmMGZIcg?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
