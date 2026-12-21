@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T04:34:50.268828+00:00",
+  "last_updated": "2026-12-21T17:40:32.221032+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -5966,12 +5966,90 @@
       "status": "reported"
     },
     {
-      "target": "Innovent To Acquire Puhe Biopharma For RMB 1.5 Billion ($224 Million) To Expand Small-Molecule Pipeline",
-      "acquirer": "Innovent",
+      "target": "Innovent Biologics",
+      "acquirer": "Innovent Biologics",
+      "status": "Private",
       "date": "21 Dec 2026",
       "deal_value_usd": 224000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "RMB1.5B (~US$224M) plus contingent payments",
+      "premium": "Not disclosed",
+      "therapeutic_area": "Oncology / Immunology / Metabolic disease",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTktOMTNjelJWNjNGU1R1UFhjYkNXbWpTOElFejZFbEtnRkR2VTgxWTZZckpnR2Fqak9KTnYyZi11U1g3V25RaFRuQUtLTFI3NGlmbGNXcW92Vzc3SkFiMVZsRUNLamtIUDlKYlhpMVhKcTBNUjB4YzgxdEdIRlRxbmtlNlJNU3NYRHIzXzF0aUwzQzRBVWExQmowTERsVzNiV3g3Z2M5aUc0RFFhdUZmZ2ZBV0tkUVYtMnRYTA?oc=5",
+      "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AMGEN AND SOUFFLÉ THERAPEUTICS ANNOUNCE BROAD STRATEGIC COLLABORATION TO ADVANCE siRNA MEDICINES",
+      "acquirer": "AMGEN",
+      "date": "21 Dec 2026",
+      "deal_value_usd": 500000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/amgen-and-souffle-therapeutics-announce-broad-strategic-collaboration-to-advance-sirna-medicines-302972380.html",
+      "status": "reported"
+    },
+    {
+      "target": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline",
+      "acquirer": null,
+      "date": "21 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Cardiovascular / Metabolic",
+      "link": "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html",
+      "status": "reported"
+    },
+    {
+      "target": "AbbVie boosts obesity pipeline with $2.2 billion acquisition of China-based Raynovent",
+      "acquirer": null,
+      "date": "21 Dec 2026",
+      "deal_value_usd": 2200000000.0,
+      "therapeutic_area": "Cardiovascular / Metabolic",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdGFNaGo5YWE2d1NKRzdHOWpxMVppUmUxOEREcDBoTVZEalY4RTdLbWp1VVlNdVM0QVl3NDNhakZzYlRIeEJnUHpxZS1DYVJaUHhZdDhVVnAzZ05MMjJLZ2dHUnU4ajNwZ2pDTWR0TWFXVVA1RUpweGFubF9fVXZoWmpFc3NsTkRIRklUZFNrblhPS09lSFlCSDF1bS1oOGdjSFF5UkxGSW1KTFlMUTQ3UkVn?oc=5",
       "status": "reported",
       "source": "news"
     }
