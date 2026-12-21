@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T23:09:49.256050+00:00",
+  "last_updated": "2026-12-21T04:34:50.268828+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -5907,6 +5907,73 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Innovent Announces Strategic Acquisition of Puhe Biopharma to Strengthen Small-Molecule R&D Capabilities and Build a Cutting-Edge Pipeline Portfolio",
+      "acquirer": null,
+      "date": "21 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Oncology",
+      "link": "https://www.prnewswire.com/news-releases/innovent-announces-strategic-acquisition-of-puhe-biopharma-to-strengthen-small-molecule-rd-capabilities-and-build-a-cutting-edge-pipeline-portfolio-302972317.html",
+      "status": "reported"
+    },
+    {
+      "target": "Innovent To Acquire Puhe Biopharma For RMB 1.5 Billion ($224 Million) To Expand Small-Molecule Pipeline",
+      "acquirer": "Innovent",
+      "date": "21 Dec 2026",
+      "deal_value_usd": 224000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTktOMTNjelJWNjNGU1R1UFhjYkNXbWpTOElFejZFbEtnRkR2VTgxWTZZckpnR2Fqak9KTnYyZi11U1g3V25RaFRuQUtLTFI3NGlmbGNXcW92Vzc3SkFiMVZsRUNLamtIUDlKYlhpMVhKcTBNUjB4YzgxdEdIRlRxbmtlNlJNU3NYRHIzXzF0aUwzQzRBVWExQmowTERsVzNiV3g3Z2M5aUc0RFFhdUZmZ2ZBV0tkUVYtMnRYTA?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
