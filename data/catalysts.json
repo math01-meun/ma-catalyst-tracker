@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T11:06:13.402759+00:00",
+  "last_updated": "2026-12-22T18:53:47.906965+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -5306,13 +5306,16 @@
       "status": "reported"
     },
     {
-      "target": "BioStem Technologies Amends BioTissue Asset Purchase Agreement, Eliminating Payment for Catalyze and Introducing Tiered Royalty Structure",
-      "acquirer": null,
-      "date": "16 Dec 2026",
+      "target": "OMERS Life Sciences (Royalty Purchase)",
+      "acquirer": "BridgeBio",
+      "status": "Licensing",
+      "date": "21 Dec 2026",
       "deal_value_usd": 25000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "Upfront US$25M / US$25M",
+      "premium": "N/A",
+      "therapeutic_area": "Transthyretin amyloid cardiomyopathy",
       "link": "https://www.globenewswire.com/news-release/2026/12/16/3422466/0/en/biostem-technologies-amends-biotissue-asset-purchase-agreement-eliminating-payment-for-catalyze-and-introducing-tiered-royalty-structure.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
       "target": "PetMed Express Responds to SilverCape’s Announcement that it is Prepared to Submit a Revised Unsolicited Acquisition Proposal",
@@ -5591,14 +5594,16 @@
       "source": "biobucks"
     },
     {
-      "target": "Biotech Nearly Triples on Acquisition and $80 Million Financing",
-      "acquirer": null,
-      "date": "19 Dec 2026",
+      "target": "Gilead Sciences",
+      "acquirer": "Gilead Sciences",
+      "status": "Private",
+      "date": "21 Dec 2026",
       "deal_value_usd": 80000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "US$80M",
+      "premium": "Not applicable",
+      "therapeutic_area": "Oncology / Immuno-oncology",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQZENFU0x4NkZwU2ZoYzNvcUs1OFd1NUlJS0E0aWlEcEpUaVgtbjh3WUctTGw0TktJSkFla2V0SEg3N1NWQ3NDclpnV29EQ3FJcW9YWENZRVVCM29QOHV1RFRaUGN3V0d2RzJaczViM05HLWV4d0FTb3MxdmV0Uk8teFJZS3dxQ0V6QXAtYXVnOXZoazY1VHJGQ0xoeHdhRzR5Y1dTQjZFNWJPSGRralJQcmdzMmZmblhYV2R1N252cXF0aE9OZzJFOURYZjlydU5iWVNJN1NQbkljVmJpdlViWXBPT2w4Qzln?oc=5",
-      "status": "reported",
-      "source": "news"
+      "source": "biobucks"
     },
     {
       "target": "Aurobindo Pharma's US arm acquires 70% stake in supplements firm Lightning Intermediate for $115.5 million — All we know",
@@ -6026,22 +6031,28 @@
       "source": "biobucks"
     },
     {
-      "target": "AMGEN AND SOUFFLÉ THERAPEUTICS ANNOUNCE BROAD STRATEGIC COLLABORATION TO ADVANCE siRNA MEDICINES",
-      "acquirer": "AMGEN",
+      "target": "Soufflé Therapeutics (Research Collaboration and License)",
+      "acquirer": "Amgen",
+      "status": "Licensing",
       "date": "21 Dec 2026",
-      "deal_value_usd": 500000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_usd": 6850000000.0,
+      "deal_value_text": "Upfront US$500M / Up to US$6.85B, plus royalties and separate conditional equity",
+      "premium": "N/A",
+      "therapeutic_area": "Multiple indications",
       "link": "https://www.prnewswire.com/news-releases/amgen-and-souffle-therapeutics-announce-broad-strategic-collaboration-to-advance-sirna-medicines-302972380.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
-      "target": "AbbVie Enters into Exclusive Licensing Agreement with Raynovent, Expanding Obesity Pipeline",
-      "acquirer": null,
+      "target": "Raynovent Biotech (Regional License)",
+      "acquirer": "AbbVie",
+      "status": "Licensing",
       "date": "21 Dec 2026",
-      "deal_value_usd": null,
-      "therapeutic_area": "Cardiovascular / Metabolic",
+      "deal_value_usd": 2200000000.0,
+      "deal_value_text": "Upfront US$150M / Up to US$2.2B, plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Obesity / Metabolic disease",
       "link": "https://www.prnewswire.com/news-releases/abbvie-enters-into-exclusive-licensing-agreement-with-raynovent-expanding-obesity-pipeline-302972343.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
       "target": "AbbVie boosts obesity pipeline with $2.2 billion acquisition of China-based Raynovent",
@@ -6148,6 +6159,109 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Medivir (Global License)",
+      "acquirer": "Formation Bio",
+      "status": "Licensing",
+      "date": "22 Dec 2026",
+      "deal_value_usd": 397500000.0,
+      "deal_value_text": "Upfront US$30M / Up to US$397.5M, plus royalties and other contingent payments",
+      "premium": "N/A",
+      "therapeutic_area": "Musculoskeletal disease / Rare bone disorders",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Salubris (Global License)",
+      "acquirer": "cAMPfield Therapeutics",
+      "status": "Licensing",
+      "date": "21 Dec 2026",
+      "deal_value_usd": 825000000.0,
+      "deal_value_text": "Upfront US$45M combined upfront and near-term payments (split undisclosed) / Up to US$825M, plus tiered royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Inflammatory bowel disease",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Corellia AI (Global License)",
+      "acquirer": "Ipsen",
+      "status": "Licensing",
+      "date": "21 Dec 2026",
+      "deal_value_usd": 880000000.0,
+      "deal_value_text": "Upfront Not disclosed / Up to US$880M, plus royalties",
+      "premium": "N/A",
+      "therapeutic_area": "Haematological cancers",
+      "link": "https://www.biobucks.co/biotech-bdl-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "SpliSense Announces Exclusive Global Licensing Agreement with AstraZeneca",
+      "acquirer": null,
+      "date": "22 Dec 2026",
+      "deal_value_usd": 440000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/splisense-announces-exclusive-global-licensing-agreement-with-astrazeneca-302973449.html",
+      "status": "reported"
+    },
+    {
+      "target": "DuPont to acquire Nelipak Healthcare Packaging for $1.625 billion",
+      "acquirer": "DuPont",
+      "date": "22 Dec 2026",
+      "deal_value_usd": 1625000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQjdoaWRlUy13R0luUVk0TDVQTmI4WGJ0eFZnT3ZHS1RQUVpCT2tUODNEWllzbFI0a0gzbGYzWjRULTlBSzEwaGxoMnFJSFRzbHFTdE85T3pCUUllNWpFOEJZS2RiODhJb3h6UXg5UnFNeWtiOGRJenhJRW1jbmVrc0hHdGpwckkxYVRZMVRqeG1XQ3Z0ZWlRbjZjOUx0b1IzZEdLNXpqdVLSAa8BQVVfeXFMTzNDR2doUzc0Njg2d0d5UjhaMDN6a2xHUk1mWVpGeWFvMmEwZTJUa21xWC1QUTFka2Y0LUZiV2w4RldINVl3aWZRaWJpclR3X0dOWHBzWXJxamRwYXhvcXVydVl6cVNfTzdEczE5djNwTHVmN0dHTGZlRTRNZk1vazQxdmV4MzUzVG9YUEpXU1dSOFNnY3R6dU1RZXlTNzZ2SzFoellEVWVJRG5PX3d1Zw?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
