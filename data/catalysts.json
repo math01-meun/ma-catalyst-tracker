@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22T18:53:47.906965+00:00",
+  "last_updated": "2026-12-23T00:13:05.083092+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -6262,6 +6262,63 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQjdoaWRlUy13R0luUVk0TDVQTmI4WGJ0eFZnT3ZHS1RQUVpCT2tUODNEWllzbFI0a0gzbGYzWjRULTlBSzEwaGxoMnFJSFRzbHFTdE85T3pCUUllNWpFOEJZS2RiODhJb3h6UXg5UnFNeWtiOGRJenhJRW1jbmVrc0hHdGpwckkxYVRZMVRqeG1XQ3Z0ZWlRbjZjOUx0b1IzZEdLNXpqdVLSAa8BQVVfeXFMTzNDR2doUzc0Njg2d0d5UjhaMDN6a2xHUk1mWVpGeWFvMmEwZTJUa21xWC1QUTFka2Y0LUZiV2w4RldINVl3aWZRaWJpclR3X0dOWHBzWXJxamRwYXhvcXVydVl6cVNfTzdEczE5djNwTHVmN0dHTGZlRTRNZk1vazQxdmV4MzUzVG9YUEpXU1dSOFNnY3R6dU1RZXlTNzZ2SzFoellEVWVJRG5PX3d1Zw?oc=5",
       "status": "reported",
       "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Nona Biosciences Announces License Agreement with AstraZeneca to Advance Next-Generation T-Cell Engagers",
+      "acquirer": null,
+      "date": "23 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/nona-biosciences-announces-license-agreement-with-astrazeneca-to-advance-next-generation-t-cell-engagers-302974044.html",
+      "status": "reported"
     }
   ]
 }
