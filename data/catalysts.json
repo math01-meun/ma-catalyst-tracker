@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23T23:59:47.956869+00:00",
+  "last_updated": "2026-12-24T05:53:18.717924+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -6472,6 +6472,127 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Oak Hill Bio Debuts as Publicly Traded Company Focused on Clinical Development of ASO Therapy for Angelman Syndrome",
+      "acquirer": null,
+      "date": "23 Dec 2026",
+      "deal_value_usd": 176000000.0,
+      "therapeutic_area": "Rare Disease",
+      "link": "https://www.globenewswire.com/news-release/2026/12/23/3427123/0/en/oak-hill-bio-debuts-as-publicly-traded-company-focused-on-clinical-development-of-aso-therapy-for-angelman-syndrome.html",
+      "status": "reported"
+    },
+    {
+      "target": "Letter to Shareholders from Tevogen CEO Dr. Ryan Saadi",
+      "acquirer": null,
+      "date": "23 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/23/3426914/0/en/letter-to-shareholders-from-tevogen-ceo-dr-ryan-saadi.html",
+      "status": "reported"
+    },
+    {
+      "target": "ANI Pharmaceuticals Offer for Egetis Therapeutics Accepted and All Conditions of Offer Satisfied",
+      "acquirer": null,
+      "date": "21 Dec 2026",
+      "deal_value_usd": 300000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/21/3425513/0/en/ani-pharmaceuticals-offer-for-egetis-therapeutics-accepted-and-all-conditions-of-offer-satisfied.html",
+      "status": "reported"
+    },
+    {
+      "target": "EssilorLuxottica signs an agreement to acquire New Look Vision Group in North America",
+      "acquirer": "EssilorLuxottica signs an agreement",
+      "date": "24 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/24/3427179/0/en/essilorluxottica-signs-an-agreement-to-acquire-new-look-vision-group-in-north-america.html",
+      "status": "reported"
+    },
+    {
+      "target": "Integrity Care Group Expands Kansas Healthcare Network with Acquisition of Three NextCare Clinics",
+      "acquirer": null,
+      "date": "22 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/22/3426011/0/en/integrity-care-group-expands-kansas-healthcare-network-with-acquisition-of-three-nextcare-clinics.html",
+      "status": "reported"
+    },
+    {
+      "target": "Werewolf Therapeutics Announces 1-for-16 Reverse Stock Split in Connection with Proposed Merger with Ambros Therapeutics",
+      "acquirer": null,
+      "date": "18 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Oncology",
+      "link": "https://www.globenewswire.com/news-release/2026/12/18/3424351/0/en/werewolf-therapeutics-announces-1-for-16-reverse-stock-split-in-connection-with-proposed-merger-with-ambros-therapeutics.html",
+      "status": "reported"
+    },
+    {
+      "target": "Antengene Triggers the Full USD 20 Million Near-Term Milestone Payments Under the Global License Agreement with UCB for ATG-201",
+      "acquirer": null,
+      "date": "24 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/antengene-triggers-the-full-usd-20-million-near-term-milestone-payments-under-the-global-license-agreement-with-ucb-for-atg-201-302974373.html",
+      "status": "reported"
+    },
+    {
+      "target": "Boundless Bio closes Serapha merger, $138M Series A, 1-for-30 split",
+      "acquirer": null,
+      "date": "23 Dec 2026",
+      "deal_value_usd": 138000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVUI0Vk1mVnFMeE9NbEhJekRfVC1RTUFmXzJjdUpBMFhCTVRNRFQ2RXZOamR0SnQ5T0YydVJmelVtSnZfVXJEcmFFbjF6NzJjc2Z3XzEwcnNjNUMzYUhCZTVuR09KSVAzVGl5TFRMeGc3Ni1SQXpHWVBOLUNjeXk4R0JZZHBTelIzanNYT0pR?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
