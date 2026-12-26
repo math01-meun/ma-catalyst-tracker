@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T14:44:36.887366+00:00",
+  "last_updated": "2026-12-26T19:58:02.285106+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -6245,13 +6245,16 @@
       "source": "biobucks"
     },
     {
-      "target": "SpliSense Announces Exclusive Global Licensing Agreement with AstraZeneca",
-      "acquirer": null,
+      "target": "SpliSense (Global License)",
+      "acquirer": "AstraZeneca",
+      "status": "Licensing",
       "date": "22 Dec 2026",
       "deal_value_usd": 440000000.0,
-      "therapeutic_area": "Other Biotech",
+      "deal_value_text": "Upfront Not disclosed / Up to US$440M",
+      "premium": "N/A",
+      "therapeutic_area": "Respiratory diseases",
       "link": "https://www.prnewswire.com/news-releases/splisense-announces-exclusive-global-licensing-agreement-with-astrazeneca-302973449.html",
-      "status": "reported"
+      "source": "biobucks"
     },
     {
       "target": "DuPont to acquire Nelipak Healthcare Packaging for $1.625 billion",
@@ -6843,6 +6846,54 @@
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUWVQMjRVMDFGZ2FzbVJXZlVJSEFJY0pjcHBFaVBzZEtNckJwdmlKOGFEM2I3Sk1YQm10TEZBS1prZWpyQmJjWE1SWDBKSVM0RHU3ZTQzZVJ3VU5KOE1taHFVSmxQQ0hkUk5MTnNoRDZ2bW5PQTg4NERYQU1yNl9yZjQ4NFdYX2tnOWRNOFNjSDVTeEU?oc=5",
       "status": "reported",
       "source": "news"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
     },
     {
       "target": "Eli Lilly",
