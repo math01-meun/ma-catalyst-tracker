@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T18:42:40.083872+00:00",
+  "last_updated": "2026-12-29T02:50:17.843148+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -7288,6 +7288,108 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Psyence BioMed Signs Definitive Agreement Securing U.S. Ibogaine License, Supply and Distribution Rights",
+      "acquirer": null,
+      "date": "28 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/28/3427657/0/en/psyence-biomed-signs-definitive-agreement-securing-u-s-ibogaine-license-supply-and-distribution-rights.html",
+      "status": "reported"
+    },
+    {
+      "target": "Tiziana Life Sciences Announces Acquisition of Shares by Executive Chairman and Founder",
+      "acquirer": null,
+      "date": "24 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/24/3427291/0/en/tiziana-life-sciences-announces-acquisition-of-shares-by-executive-chairman-and-founder.html",
+      "status": "reported"
+    },
+    {
+      "target": "Tiziana Life Sciences Announces Acquisition of Shares by Chief Executive Officer",
+      "acquirer": null,
+      "date": "24 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/24/3427254/0/en/tiziana-life-sciences-announces-acquisition-of-shares-by-chief-executive-officer.html",
+      "status": "reported"
+    },
+    {
+      "target": "Ambros Therapeutics Announces Closing of Merger with Werewolf Therapeutics and Previously Announced Oversubscribed Private Placement of $150 Million",
+      "acquirer": "Ambros Therapeutics Announces Closing of Merger with Werewolf Therapeutics",
+      "date": "28 Dec 2026",
+      "deal_value_usd": 150000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/28/3427864/0/en/ambros-therapeutics-announces-closing-of-merger-with-werewolf-therapeutics-and-previously-announced-oversubscribed-private-placement-of-150-million.html",
+      "status": "reported"
+    },
+    {
+      "target": "Synkrino Development Company Announces Collaboration with Mayo Clinic",
+      "acquirer": null,
+      "date": "28 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/28/3427705/0/en/synkrino-development-company-announces-collaboration-with-mayo-clinic.html",
+      "status": "reported"
+    },
+    {
+      "target": "Eos SENOLYTIX Completes Merger with Pulmatrix and Receives Nasdaq Initial Listing Approval",
+      "acquirer": null,
+      "date": "24 Dec 2026",
+      "deal_value_usd": 18000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/24/3427334/0/en/eos-senolytix-completes-merger-with-pulmatrix-and-receives-nasdaq-initial-listing-approval.html",
+      "status": "reported"
     }
   ]
 }
