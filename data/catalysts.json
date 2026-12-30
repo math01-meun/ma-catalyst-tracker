@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30T05:27:43.956129+00:00",
+  "last_updated": "2026-12-30T15:59:24.718791+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -7534,6 +7534,73 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Eli Lilly",
+      "acquirer": "Eli Lilly",
+      "status": "Private",
+      "date": "16 Jun 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Neuroscience / Pain / Non-opioid analgesia",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Pathos AI",
+      "acquirer": "Pathos AI",
+      "status": "Private",
+      "date": "06 May 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Precision oncology",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Sensei Biotherapeutics",
+      "acquirer": "Sensei Biotherapeutics",
+      "status": "Private",
+      "date": "18 Feb 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Not disclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / Tumor metabolism",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "AstraZeneca",
+      "acquirer": "AstraZeneca",
+      "status": "Private",
+      "date": "13 Jan 2026",
+      "deal_value_usd": null,
+      "deal_value_text": "Undisclosed",
+      "premium": "N/A",
+      "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
+      "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
+      "source": "biobucks"
+    },
+    {
+      "target": "Zydus and Formycon sign exclusive licensing agreement for pembrolizumab biosimilar FYB206 for European market",
+      "acquirer": "Zydus",
+      "date": "30 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.prnewswire.com/news-releases/zydus-and-formycon-sign-exclusive-licensing-agreement-for-pembrolizumab-biosimilar-fyb206-for-european-market-302976464.html",
+      "status": "reported"
+    },
+    {
+      "target": "J&J Completes $2.2 Billion Ollin Biosciences Acquisition",
+      "acquirer": null,
+      "date": "30 Dec 2026",
+      "deal_value_usd": 2200000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZ2tmbXZSbnh0dVV0TnEwOGUya0ZjUFBqRGVEd28tQXBkbC1pWnFlTFdhZWxhLUhZbk1BMXZ1WnZBMWR6eW5sSE9DM0hDY2h2ZThjLWN3Q0JOZDNsRjQ2bEEyYnpjNUVkb0tIdzM5dXIxSWJlZHhJWDBmUUltaTNaeVo3ZllsWFNhV1hPRDNBQjk0bDFNTk1IeExBdmpNT1N5Tkg5Sy12Y2M0bDA?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
