@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31T16:03:14.323676+00:00",
+  "last_updated": "2027-01-02T20:34:32.040303+00:00",
   "source": "BioBucks M&A Tracker 2026",
   "deals": [
     {
@@ -7754,6 +7754,52 @@
       "therapeutic_area": "Oncology / AI-enabled pathology and biomarker discovery",
       "link": "https://www.biobucks.co/biotech-ma-tracker-2026",
       "source": "biobucks"
+    },
+    {
+      "target": "Intelligent Bio Solutions Signs Definitive Agreement to Acquire SMARTOX®, Strengthening U.S. Foothold in Non-Invasive Drug Testing",
+      "acquirer": "Intelligent Bio Solutions Signs Definitive Agreement",
+      "date": "31 Dec 2026",
+      "deal_value_usd": 2000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/31/3428837/0/en/intelligent-bio-solutions-signs-definitive-agreement-to-acquire-smartox-strengthening-u-s-foothold-in-non-invasive-drug-testing.html",
+      "status": "reported"
+    },
+    {
+      "target": "Junshi Biosciences Enters into License Agreement for JS203 (CD20/CD3 BsAb) with Fosun Wanbang",
+      "acquirer": null,
+      "date": "31 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/31/3428817/0/en/junshi-biosciences-enters-into-license-agreement-for-js203-cd20-cd3-bsab-with-fosun-wanbang.html",
+      "status": "reported"
+    },
+    {
+      "target": "Journey Medical Corporation Expands Exclusive License Agreement with Maruho Co., Ltd. for Qbrexza® / Rapifort® to Include China",
+      "acquirer": null,
+      "date": "29 Dec 2026",
+      "deal_value_usd": 7500000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/29/3427998/0/en/journey-medical-corporation-expands-exclusive-license-agreement-with-maruho-co-ltd-for-qbrexza-rapifort-to-include-china.html",
+      "status": "reported"
+    },
+    {
+      "target": "Autonomix Medical Granted U.S. Patent Covering Foundational Neural Sensing Technology",
+      "acquirer": null,
+      "date": "31 Dec 2026",
+      "deal_value_usd": null,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://www.globenewswire.com/news-release/2026/12/31/3428842/0/en/autonomix-medical-granted-u-s-patent-covering-foundational-neural-sensing-technology.html",
+      "status": "reported"
+    },
+    {
+      "target": "AstraZeneca to Acquire Rhythm Pharmaceuticals for $10.1 Billion",
+      "acquirer": "AstraZeneca",
+      "date": "02 Jan 2027",
+      "deal_value_usd": 10100000000.0,
+      "therapeutic_area": "Other Biotech",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSjFWYjllQk9Kd05xNS1OUlo3ZGRxbFNNSGl0UWVmTDFVNU9oVEdTU3hzWWdHX0NsMzRjWjM1WmVGeGd2TGZsQVdfa0c3RzVyaFZsSFZTMmk5R1R1MU1XeUxvRktiT1Q1bldpSjF6b2NhcTJxY3lhUmdEZ1EyeDJZTlZqaUlXMlVWLWRjZXoycWx1ZUww?oc=5",
+      "status": "reported",
+      "source": "news"
     }
   ]
 }
